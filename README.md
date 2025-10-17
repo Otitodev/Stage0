@@ -9,6 +9,10 @@ A simple FastAPI application built for HNG Stage 0 task. This application provid
 - **Automated Testing**: GitHub Actions workflow for testing
 - **Deployment Ready**: Configured for AWS Lambda with Mangum
 
+## Live Deployment
+[link](https://beyijgd5crptwvkn773daxzlny0jznwt.lambda-url.eu-north-1.on.aws)
+
+
 ## API Endpoints
 
 ### `GET /`
